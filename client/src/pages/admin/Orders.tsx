@@ -199,7 +199,7 @@ export function AdminOrders() {
                         return null;
                     }
                   }}
-                />
+                </Table>
               </div>
 
               {/* Pagination */}
